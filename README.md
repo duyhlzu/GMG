@@ -9,39 +9,38 @@
 </p>
 
 <p align="center">
+  <b>
+    Yuhao Du<sup>1</sup>,
+    Hui Liu<sup>2</sup>,
+    Haoxiang Peng<sup>2</sup>,
+    Xinyuan Cheng<sup>3</sup>,
+    Chengrong Wu<sup>4</sup>,
+    Jiankai Zhang<sup>1,*</sup>
+  </b>
+</p>
+
+<p align="center">
   <sub>This work was conducted through a collaboration among</sub>
 </p>
 
 <p align="center">
-  <sup>1</sup>
-  <img src="./assets/lzu.png" height="24" align="middle" alt="LZU">
-  <sub>LZU</sub>
+  <sup>1</sup><img src="./results/lzu.png" height="22" alt="LZU" align="middle"> LZU
   &nbsp;&nbsp;&nbsp;
-
-  <sup>2</sup>
-  <img src="./assets/csuft.png" height="24" align="middle" alt="CSUFT">
-  <sub>CSUFT</sub>
+  <sup>2</sup><img src="./results/csuft.png" height="22" alt="CSUFT" align="middle"> CSUFT
   &nbsp;&nbsp;&nbsp;
-
-  <sup>3</sup>
-  <img src="./assets/lmu.png" height="24" align="middle" alt="LMU">
-  <sub>LMU</sub>
+  <sup>3</sup><img src="./results/lmu.png" height="22" alt="LMU" align="middle"> LMU
   &nbsp;&nbsp;&nbsp;
-
-  <sup>4</sup>
-  <img src="./assets/manchester.png" height="24" align="middle" alt="Manchester">
-  <sub>UoM</sub>
+  <sup>4</sup><img src="./results/uom.png" height="22" alt="UoM" align="middle"> UoM
 </p>
 
 
-Official repository for GMG: A Video Prediction Method Based on Global Focus and Motion Guided. 
-
-[Paper Link: Arxiv](https://arxiv.org/abs/2503.11297) \\
-[Paper Link: TCSVT (Prefer)](https://doi.org/10.1109/TCSVT.2026.3657055)
+Official repository for GMG: A Video Prediction Method Based on Global Focus and Motion Guided. ([Paper Link](https://doi.org/10.1109/TCSVT.2026.3657055))
 
 *2026.01*: &nbsp;🎉🎉 GMG was accepted by IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)!
 
-*2026.12*: &nbsp;🎉🎉 GMG has been widely adopted as a baseline method in subsequent studies ([Google Scholar: Citing Articles](https://scholar.google.com/scholar?oi=bibs&hl=zh-CN&cites=4719732891487822535&ntpr=&sgst=1796132304_AUjE6Y4_2D61bsxv2XL_1A4LnLU07IoBcb0dVt_EiMChtesdAQ)) and has also been cited as a representative video prediction method in the [Digital Typhoon V3](https://arxiv.org/abs/2610.21654) paper.
+*2026.11*: GMG has been widely adopted as a baseline method in subsequent studies ([Google Scholar: Citing Articles](https://scholar.google.com/scholar?oi=bibs&hl=zh-CN&cites=4719732891487822535&ntpr=&sgst=1796132304_AUjE6Y4_2D61bsxv2XL_1A4LnLU07IoBcb0dVt_EiMChtesdAQ)) and has also been cited as a representative video prediction method in the [Digital Typhoon V3](https://arxiv.org/abs/2610.21654) paper.
+
+*2026.12*: As part of our ongoing research series, we have recently open-sourced **When the Past Matters: FlashBack Memory for Precipitation Nowcasting**, a follow-up work on memory-enhanced precipitation nowcasting. The paper is available on [arXiv](https://arxiv.org/abs/2606.16342), and the official code has been released on [GitHub](https://github.com/duyhlzu/Flash-Back-Memory). Welcome to check it out and stay tuned for more updates!
 
 
 ## Overview
