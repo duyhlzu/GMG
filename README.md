@@ -7,12 +7,16 @@
 <a href="https://img.shields.io/github/stars/duyhlzu/GMG" alt="arXiv">
     <img src="https://img.shields.io/github/stars/duyhlzu/GMG" /></a>
 </p>
+
 Official repository for GMG: A Video Prediction Method Based on Global Focus and Motion Guided. 
 
 [Paper Link: Arxiv](https://arxiv.org/abs/2503.11297) \\
 [Paper Link: TCSVT (Prefer)](https://doi.org/10.1109/TCSVT.2026.3657055)
 
-*2026.01*: &nbsp;🎉🎉 GMG was accepted by IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)! 
+*2026.01*: &nbsp;🎉🎉 GMG was accepted by IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)!
+
+*2026.12*: &nbsp;🎉🎉 GMG has been widely adopted as a baseline method in subsequent studies ([Google Scholar: Citing Articles](https://scholar.google.com/scholar?oi=bibs&hl=zh-CN&cites=4719732891487822535&ntpr=&sgst=1796132304_AUjE6Y4_2D61bsxv2XL_1A4LnLU07IoBcb0dVt_EiMChtesdAQ)) and has also been cited as a representative video prediction method in the [Digital Typhoon V3](https://arxiv.org/abs/2610.21654) paper.
+
 
 ## Overview
 We propose a novel approach to video prediction by introducing the Global Focus Module (GFM) and Motion Guided Module (MGM), achieving new state-of-the-art (SOTA) performance. This recurrent neural network-based method effectively predicts the motion of video subjects while capturing global data features more comprehensively. It demonstrates strong performance, particularly in handling complex spatiotemporal data, such as rainfall prediction. This advancement offers a new general video prediction solution and provides fresh insights into the development of recurrent neural networks in the field of video prediction.
