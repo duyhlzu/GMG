@@ -8,6 +8,32 @@
     <img src="https://img.shields.io/github/stars/duyhlzu/GMG" /></a>
 </p>
 
+<p align="center">
+  <sub>This work was conducted through a collaboration among</sub>
+</p>
+
+<p align="center">
+  <sup>1</sup>
+  <img src="./assets/lzu.png" height="24" align="middle" alt="LZU">
+  <sub>LZU</sub>
+  &nbsp;&nbsp;&nbsp;
+
+  <sup>2</sup>
+  <img src="./assets/csuft.png" height="24" align="middle" alt="CSUFT">
+  <sub>CSUFT</sub>
+  &nbsp;&nbsp;&nbsp;
+
+  <sup>3</sup>
+  <img src="./assets/lmu.png" height="24" align="middle" alt="LMU">
+  <sub>LMU</sub>
+  &nbsp;&nbsp;&nbsp;
+
+  <sup>4</sup>
+  <img src="./assets/manchester.png" height="24" align="middle" alt="Manchester">
+  <sub>UoM</sub>
+</p>
+
+
 Official repository for GMG: A Video Prediction Method Based on Global Focus and Motion Guided. 
 
 [Paper Link: Arxiv](https://arxiv.org/abs/2503.11297) \\
